@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T14:15:10+00:00",
+  "generated_at": "2026-11-29T14:30:08+00:00",
   "start_date": "2025-01-01",
   "months": [
     "2025-01",
@@ -27,10 +27,10 @@
     "2026-11"
   ],
   "summary": {
-    "draws": 287,
-    "total_cost": 2870,
+    "draws": 288,
+    "total_cost": 2880,
     "total_won": 550,
-    "net": -2320,
+    "net": -2330,
     "pool_wins": 0
   },
   "current_bets": [
@@ -48,8 +48,8 @@
     }
   ],
   "latest": {
-    "issue": "2026136",
-    "date": "2026-11-26",
+    "issue": "2026137",
+    "date": "2026-11-29",
     "bets": [
       {
         "reds": [
