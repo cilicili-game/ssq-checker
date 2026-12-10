@@ -1,114 +1,114 @@
 {
-  "generated_at": "2026-12-08T13:30:08+00:00",
-  "total_draws": 3538,
+  "generated_at": "2026-12-10T14:30:15+00:00",
+  "total_draws": 3539,
   "span": {
     "first_date": "2003-02-23",
-    "last_date": "2026-12-08",
+    "last_date": "2026-12-10",
     "first_issue": "2003001",
-    "last_issue": "2026141"
+    "last_issue": "2026142"
   },
   "reds": [
     {
       "num": "01",
-      "count": 683,
-      "gap": 1,
+      "count": 684,
+      "gap": 0,
       "max_gap": 26,
       "avg_gap": 4.2
     },
     {
       "num": "02",
       "count": 668,
-      "gap": 2,
+      "gap": 3,
       "max_gap": 26,
       "avg_gap": 4.3
     },
     {
       "num": "03",
-      "count": 645,
-      "gap": 12,
+      "count": 646,
+      "gap": 0,
       "max_gap": 32,
       "avg_gap": 4.5
     },
     {
       "num": "04",
       "count": 634,
-      "gap": 7,
+      "gap": 8,
       "max_gap": 47,
       "avg_gap": 4.6
     },
     {
       "num": "05",
-      "count": 634,
-      "gap": 7,
+      "count": 635,
+      "gap": 0,
       "max_gap": 43,
       "avg_gap": 4.6
     },
     {
       "num": "06",
       "count": 675,
-      "gap": 1,
+      "gap": 2,
       "max_gap": 28,
       "avg_gap": 4.2
     },
     {
       "num": "07",
       "count": 661,
-      "gap": 1,
+      "gap": 2,
       "max_gap": 24,
       "avg_gap": 4.3
     },
     {
       "num": "08",
       "count": 653,
-      "gap": 2,
+      "gap": 3,
       "max_gap": 37,
       "avg_gap": 4.4
     },
     {
       "num": "09",
       "count": 657,
-      "gap": 4,
+      "gap": 5,
       "max_gap": 28,
       "avg_gap": 4.4
     },
     {
       "num": "10",
       "count": 658,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 40,
       "avg_gap": 4.4
     },
     {
       "num": "11",
       "count": 618,
-      "gap": 5,
+      "gap": 6,
       "max_gap": 30,
       "avg_gap": 4.7
     },
     {
       "num": "12",
       "count": 629,
-      "gap": 1,
+      "gap": 2,
       "max_gap": 30,
       "avg_gap": 4.6
     },
     {
       "num": "13",
       "count": 646,
-      "gap": 9,
+      "gap": 10,
       "max_gap": 28,
       "avg_gap": 4.5
     },
     {
       "num": "14",
       "count": 698,
-      "gap": 3,
+      "gap": 4,
       "max_gap": 33,
       "avg_gap": 4.1
     },
     {
       "num": "15",
-      "count": 619,
+      "count": 620,
       "gap": 0,
       "max_gap": 32,
       "avg_gap": 4.7
@@ -116,240 +116,240 @@
     {
       "num": "16",
       "count": 623,
-      "gap": 2,
+      "gap": 3,
       "max_gap": 34,
       "avg_gap": 4.7
     },
     {
       "num": "17",
       "count": 675,
-      "gap": 7,
+      "gap": 8,
       "max_gap": 29,
       "avg_gap": 4.2
     },
     {
       "num": "18",
       "count": 672,
-      "gap": 1,
+      "gap": 2,
       "max_gap": 33,
       "avg_gap": 4.3
     },
     {
       "num": "19",
       "count": 647,
-      "gap": 3,
+      "gap": 4,
       "max_gap": 27,
       "avg_gap": 4.5
     },
     {
       "num": "20",
       "count": 661,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 42,
       "avg_gap": 4.3
     },
     {
       "num": "21",
-      "count": 598,
-      "gap": 3,
+      "count": 599,
+      "gap": 0,
       "max_gap": 33,
       "avg_gap": 4.9
     },
     {
       "num": "22",
-      "count": 688,
-      "gap": 5,
+      "count": 689,
+      "gap": 0,
       "max_gap": 42,
       "avg_gap": 4.1
     },
     {
       "num": "23",
       "count": 605,
-      "gap": 2,
+      "gap": 3,
       "max_gap": 30,
       "avg_gap": 4.8
     },
     {
       "num": "24",
       "count": 619,
-      "gap": 3,
+      "gap": 4,
       "max_gap": 25,
       "avg_gap": 4.7
     },
     {
       "num": "25",
       "count": 628,
-      "gap": 12,
+      "gap": 13,
       "max_gap": 40,
       "avg_gap": 4.6
     },
     {
       "num": "26",
       "count": 685,
-      "gap": 6,
+      "gap": 7,
       "max_gap": 34,
       "avg_gap": 4.2
     },
     {
       "num": "27",
       "count": 657,
-      "gap": 3,
+      "gap": 4,
       "max_gap": 26,
       "avg_gap": 4.4
     },
     {
       "num": "28",
       "count": 587,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 34,
       "avg_gap": 5.0
     },
     {
       "num": "29",
       "count": 601,
-      "gap": 4,
+      "gap": 5,
       "max_gap": 42,
       "avg_gap": 4.9
     },
     {
       "num": "30",
       "count": 648,
-      "gap": 5,
+      "gap": 6,
       "max_gap": 32,
       "avg_gap": 4.5
     },
     {
       "num": "31",
       "count": 606,
-      "gap": 10,
+      "gap": 11,
       "max_gap": 31,
       "avg_gap": 4.8
     },
     {
       "num": "32",
       "count": 666,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 29,
       "avg_gap": 4.3
     },
     {
       "num": "33",
       "count": 584,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 36,
-      "avg_gap": 5.0
+      "avg_gap": 5.1
     }
   ],
   "blue": [
     {
       "num": "01",
       "count": 240,
-      "gap": 0,
+      "gap": 1,
       "max_gap": 86,
       "avg_gap": 13.7
     },
     {
       "num": "02",
       "count": 212,
-      "gap": 1,
+      "gap": 2,
       "max_gap": 112,
       "avg_gap": 15.6
     },
     {
       "num": "03",
       "count": 221,
-      "gap": 2,
+      "gap": 3,
       "max_gap": 86,
       "avg_gap": 14.9
     },
     {
       "num": "04",
       "count": 219,
-      "gap": 22,
+      "gap": 23,
       "max_gap": 112,
       "avg_gap": 15.1
     },
     {
       "num": "05",
       "count": 220,
-      "gap": 5,
+      "gap": 6,
       "max_gap": 104,
       "avg_gap": 15.0
     },
     {
       "num": "06",
       "count": 219,
-      "gap": 32,
+      "gap": 33,
       "max_gap": 90,
       "avg_gap": 15.1
     },
     {
       "num": "07",
       "count": 219,
-      "gap": 43,
+      "gap": 44,
       "max_gap": 90,
       "avg_gap": 15.1
     },
     {
       "num": "08",
-      "count": 206,
-      "gap": 6,
+      "count": 207,
+      "gap": 0,
       "max_gap": 94,
-      "avg_gap": 16.1
+      "avg_gap": 16.0
     },
     {
       "num": "09",
       "count": 217,
-      "gap": 17,
+      "gap": 18,
       "max_gap": 94,
       "avg_gap": 15.2
     },
     {
       "num": "10",
       "count": 206,
-      "gap": 3,
+      "gap": 4,
       "max_gap": 62,
       "avg_gap": 16.1
     },
     {
       "num": "11",
       "count": 229,
-      "gap": 9,
+      "gap": 10,
       "max_gap": 107,
       "avg_gap": 14.4
     },
     {
       "num": "12",
       "count": 230,
-      "gap": 4,
+      "gap": 5,
       "max_gap": 92,
       "avg_gap": 14.3
     },
     {
       "num": "13",
       "count": 205,
-      "gap": 8,
+      "gap": 9,
       "max_gap": 84,
       "avg_gap": 16.2
     },
     {
       "num": "14",
       "count": 219,
-      "gap": 23,
+      "gap": 24,
       "max_gap": 94,
       "avg_gap": 15.1
     },
     {
       "num": "15",
       "count": 238,
-      "gap": 10,
+      "gap": 11,
       "max_gap": 83,
       "avg_gap": 13.8
     },
     {
       "num": "16",
       "count": 238,
-      "gap": 33,
+      "gap": 34,
       "max_gap": 68,
       "avg_gap": 13.8
     }
